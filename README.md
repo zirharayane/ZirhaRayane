@@ -23,7 +23,7 @@
 
 I'm **Rayane**, an artist and developer based in Morocco. I build responsive front-end interfaces, design custom visual assets, and write lightweight tools in Python and JavaScript. 
 
-Beyond code and digital sketching, I spend my time tinkering with mechanical systems, electronics, and optimizing hardware. Whether it's crafting a UI prototype, drawing custom artwork, or configuring a setup, I focus on clean execution and getting things done fast.
+Beyond code and digital sketching, I spend my time analyzing (looking at) mechanical systems, electronics, and optimizing hardware. Whether it's making prototypes, drawing custom artwork, or configuring a setup, I focus on clean execution and getting things done fast while leaving my touch.
 
 > **Languages:** English • Français • العربية
 
