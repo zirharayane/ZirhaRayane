@@ -1,24 +1,23 @@
 <div align="center">
 
-<!-- Pure Warm Gold/Yellow Animated Top Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=21,22,23&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=36&fontColor=ffffff&desc=DEV%20%E2%80%A2%20ART%20%E2%80%A2%20HARDWARE&descFontSize=16&descAlignY=58&descColor=fef08a&animation=fadeIn" width="100%" alt="Header" />
+<!-- Yellow/Gold Waving Top Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FBBF24,F59E0B,D97706&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=36&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header" />
 
-<!-- Round Avatar with Gold Accent Ring -->
-<p align="center" style="margin-top: -30px;">
-  <svg width="114" height="114" viewBox="0 0 114 114">
-    <defs>
-      <clipPath id="circleView">
-        <circle cx="57" cy="57" r="52" fill="#FFFFFF" />
-      </clipPath>
-    </defs>
-    <circle cx="57" cy="57" r="55" fill="#eab308" />
-    <image href="https://github.com/zirharayane.png" width="114" height="114" clip-path="url(#circleView)" />
-  </svg>
+<!-- White Typing Text (Placed right below banner) -->
+<p align="center" style="margin-top: -10px;">
+  <a href="https://rayane.top">
+    <img src="https://readme-typing-svg.demolab.com?font=system-ui&size=16&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=500&lines=DEV+%E2%80%A2+ART+%E2%80%A2+HARDWARE;FRONT-END+%26+VISUAL+DESIGN;PYTHON+%26+SCRIPTS;MECHANICS+%26+ELECTRONICS" alt="Typing Banner Text" />
+  </a>
+</p>
+
+<!-- Round Avatar with Yellow Border -->
+<p align="center" style="margin-top: 10px;">
+  <img src="https://github.com/zirharayane.png" width="114" height="114" style="border-radius: 50%; border: 3px solid #F59E0B; object-fit: cover;" alt="Rayane" />
 </p>
 
 <!-- Pill Links -->
 <a href="https://rayane.top"><img src="https://img.shields.io/badge/🌐_WEBSITE-rayane.top-38BDF8?style=for-the-badge&logoColor=white" /></a>
-<a href="mailto:contact@rayane.top"><img src="https://img.shields.io/badge/✉️_EMAIL-contact@rayane.top-EAB308?style=for-the-badge&logoColor=black" /></a>
+<a href="mailto:contact@rayane.top"><img src="https://img.shields.io/badge/✉️_EMAIL-contact@rayane.top-F59E0B?style=for-the-badge&logoColor=black" /></a>
 <img src="https://img.shields.io/badge/📍_LOCATION-Morocco-10B981?style=for-the-badge&logoColor=white" />
 
 <br/><br/>
