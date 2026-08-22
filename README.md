@@ -53,7 +53,7 @@
 
 <!-- GitHub Profile Picture Sync -->
 <p align="center">
-  <img src="https://github.com/zirharayane.png" width="110" height="110" style="border-radius: 50%; border: 3px solid #38bdf8;" alt="Rayane Profile Picture" />
+  <img src="https://github.com/zirharayane.png" width="110" height="110" style="border-radius: 50%; border: 3px solid #38bdf8; margin-top: -55px; box-shadow: 0 10px 25px rgba(0,0,0,0.5);" alt="Rayane Profile Picture" />
 </p>
 
 ### 🎨 Artist & Front-End Developer
@@ -62,7 +62,10 @@ Building fast, sharp web apps and visual interfaces. Focused on clean layouts, s
 
 **Languages:** English • Français • العربية
 
-[🌐 rayane.top](https://rayane.top) &nbsp;|&nbsp; [✉️ contact@rayane.top](mailto:contact@rayane.top)
+<br/>
+
+[![Website](https://img.shields.io/badge/🌐_rayane.top-38BDF8?style=for-the-badge&logoColor=white)](https://rayane.top)
+[![Email Me](https://img.shields.io/badge/✉️_contact@rayane.top-8B5CF6?style=for-the-badge&logoColor=white)](mailto:contact@rayane.top)
 
 <br/>
 
@@ -72,10 +75,21 @@ Building fast, sharp web apps and visual interfaces. Focused on clean layouts, s
 
 ### 🛠️ Stack & Tools
 
-* **Front-End & UI:** HTML5, CSS3, JavaScript, React
-* **Logic & Back-End:** Python
-* **Visuals & Design:** Figma, Digital Art, UI/UX Mockups
-* **Workflow:** Git, GitHub, Vercel
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<br/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/UI%2FUX_Design-8B5CF6?style=for-the-badge&logo=adobexd&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+
+</div>
 
 ---
 
