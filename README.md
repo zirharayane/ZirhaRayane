@@ -1,18 +1,11 @@
 <div align="center">
 
-<!-- Yellow/Gold Waving Top Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FBBF24,F59E0B,D97706&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=36&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header" />
+<!-- Yellow Waving Top Banner with Blinking Text & Subtitle -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FBBF24,F59E0B,D97706&height=220&section=header&text=RAYANE&fontSize=52&fontAlignY=38&fontColor=ffffff&animation=twinkling&desc=FRONT-END%20%E2%80%A2%20ART%20%E2%80%A2%20HARDWARE&descFontSize=16&descAlignY=60&descColor=ffffff" width="100%" alt="Header" />
 
-<!-- White Typing Text (Placed right below banner) -->
-<p align="center" style="margin-top: -10px;">
-  <a href="https://rayane.top">
-    <img src="https://readme-typing-svg.demolab.com?font=system-ui&size=16&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=500&lines=DEV+%E2%80%A2+ART+%E2%80%A2+HARDWARE;FRONT-END+%26+VISUAL+DESIGN;PYTHON+%26+SCRIPTS;MECHANICS+%26+ELECTRONICS" alt="Typing Banner Text" />
-  </a>
-</p>
-
-<!-- Round Avatar with Yellow Border -->
-<p align="center" style="margin-top: 10px;">
-  <img src="https://github.com/zirharayane.png" width="114" height="114" style="border-radius: 50%; border: 3px solid #F59E0B; object-fit: cover;" alt="Rayane" />
+<!-- Round Profile Picture -->
+<p align="center">
+  <img src="https://github.com/zirharayane.png" width="120" height="120" style="border-radius: 50%; border: 4px solid #F59E0B; margin-top: 10px;" alt="Rayane" />
 </p>
 
 <!-- Pill Links -->
@@ -30,7 +23,7 @@
 
 I'm **Rayane**, an artist and developer based in Morocco. I build responsive front-end interfaces, design custom visual assets, and write lightweight tools in Python and JavaScript. 
 
-Beyond code and digital sketching, I spend my time tinkering with mechanical systems, electronics, and classic vintage cars. Whether it's crafting a landing page, drawing custom artwork, or wiring up a project, I focus on clean execution and getting things done fast.
+Beyond code and digital sketching, I spend my time tinkering with mechanical systems, electronics, and optimizing hardware. Whether it's crafting a UI prototype, drawing custom artwork, or configuring a setup, I focus on clean execution and getting things done fast.
 
 > **Languages:** English • Français • العربية
 
@@ -41,9 +34,9 @@ Beyond code and digital sketching, I spend my time tinkering with mechanical sys
 | Domain | Focus & Tools |
 | :--- | :--- |
 | **🎨 Visual Art & Design** | Sketching, digital illustration, Figma UI/UX, brand styling |
-| **💻 Front-End Engineering** | Modern HTML5/CSS3, JavaScript, React, dynamic responsive layouts |
-| **⚙️ Scripting & Automation** | Python tooling, lightweight backend tasks, web scrapers |
-| **⚡ Hardware & Electronics** | Mechanical setups, circuit basics, PC tuning & optimization |
+| **💻 Front-End Engineering** | Modern HTML5/CSS3, JavaScript, React, dynamic layouts |
+| **⚙️ Scripting & Automation** | Python tooling, lightweight backend tasks, custom workflows |
+| **⚡ Hardware & Systems** | Hardware configuration, mechanics, system tuning |
 
 ---
 
