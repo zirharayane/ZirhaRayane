@@ -1,18 +1,19 @@
 <div align="center">
 
-<!-- Warm Golden / Amber Waving Header with Fade Animation -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=25,28,30&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=38&animation=fadeIn" width="100%" alt="Header" />
+<!-- Warm Golden/Yellow Animated Top Banner with Built-in Title & Subtitle -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,28&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=36&fontColor=ffffff&desc=DEV%20%E2%80%A2%20ART%20%E2%80%A2%20HARDWARE&descFontSize=16&descAlignY=58&descColor=f8fafc&animation=fadeIn" width="100%" alt="Header" />
 
-<!-- Live Typing Text Under Name (Warm Amber Accent) -->
+<!-- Round Avatar (SVG Masked so it is perfectly circular on all browsers) -->
 <p align="center" style="margin-top: -30px;">
-  <a href="https://rayane.top">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=500&lines=DEV+%E2%80%A2+ART+%E2%80%A2+HARDWARE;FRONT-END+%26+VISUAL+DESIGN;PYTHON+%26+SCRIPTS;MECHANICS+%26+ELECTRONICS" alt="Typing Banner Text" />
-  </a>
-</p>
-
-<!-- Perfectly Round Avatar (Forces round shape via 500px radius & clip mask) -->
-<p align="center" style="margin-top: 15px;">
-  <img src="https://github.com/zirharayane.png" width="115" height="115" style="border-radius: 500px; -webkit-border-radius: 500px; border: 3px solid #f59e0b; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: cover;" alt="Rayane" />
+  <svg width="114" height="114" viewBox="0 0 114 114">
+    <defs>
+      <clipPath id="circleView">
+        <circle cx="57" cy="57" r="52" fill="#FFFFFF" />
+      </clipPath>
+    </defs>
+    <circle cx="57" cy="57" r="55" fill="#f59e0b" />
+    <image href="https://github.com/zirharayane.png" width="114" height="114" clip-path="url(#circleView)" />
+  </svg>
 </p>
 
 <!-- Pill Links -->
@@ -65,6 +66,21 @@ Beyond code and digital sketching, I spend my time tinkering with mechanical sys
 </div>
 
 ---
+
+<div align="center">
+
+[![Email Me](https://img.shields.io/badge/Send_a_Message-contact@rayane.top-F59E0B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@rayane.top)
+[![Visit Website](https://img.shields.io/badge/View_Portfolio-rayane.top-38BDF8?style=for-the-badge&logo=safari&logoColor=white)](https://rayane.top)
+
+<br/><br/>
+
+<!-- Matching Warm Yellow/Amber Bottom Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,28&height=140&section=footer&animation=fadeIn" width="100%" alt="Footer Banner" />
+
+<br/>
+<sub>© 2026 Rayane — Built with Code & Craft</sub>
+
+</div>
 
 ### 🤝 Let's Work Together
 
