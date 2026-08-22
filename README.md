@@ -1,16 +1,23 @@
 <div align="center">
 
-<!-- Waving Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,20&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=38&desc=DEV%20%E2%80%A2%20ART%20%E2%80%A2%20HARDWARE&descFontSize=15&descAlignY=58&animation=twinkling" width="100%" alt="Header" />
+<!-- Warm Golden / Amber Waving Header with Fade Animation -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=25,28,30&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=38&animation=fadeIn" width="100%" alt="Header" />
 
-<!-- Profile Picture -->
-<p align="center" style="margin-top: -45px;">
-  <img src="https://github.com/zirharayane.png" width="110" height="110" style="border-radius: 50%; border: 3px solid #38bdf8; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" alt="Rayane" />
+<!-- Live Typing Text Under Name (Warm Amber Accent) -->
+<p align="center" style="margin-top: -30px;">
+  <a href="https://rayane.top">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=500&lines=DEV+%E2%80%A2+ART+%E2%80%A2+HARDWARE;FRONT-END+%26+VISUAL+DESIGN;PYTHON+%26+SCRIPTS;MECHANICS+%26+ELECTRONICS" alt="Typing Banner Text" />
+  </a>
+</p>
+
+<!-- Perfectly Round Avatar (Forces round shape via 500px radius & clip mask) -->
+<p align="center" style="margin-top: 15px;">
+  <img src="https://github.com/zirharayane.png" width="115" height="115" style="border-radius: 500px; -webkit-border-radius: 500px; border: 3px solid #f59e0b; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: cover;" alt="Rayane" />
 </p>
 
 <!-- Pill Links -->
 <a href="https://rayane.top"><img src="https://img.shields.io/badge/🌐_WEBSITE-rayane.top-38BDF8?style=for-the-badge&logoColor=white" /></a>
-<a href="mailto:contact@rayane.top"><img src="https://img.shields.io/badge/✉️_EMAIL-contact@rayane.top-8B5CF6?style=for-the-badge&logoColor=white" /></a>
+<a href="mailto:contact@rayane.top"><img src="https://img.shields.io/badge/✉️_EMAIL-contact@rayane.top-F59E0B?style=for-the-badge&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/📍_LOCATION-Morocco-10B981?style=for-the-badge&logoColor=white" />
 
 <br/><br/>
