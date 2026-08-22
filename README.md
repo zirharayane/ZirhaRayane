@@ -68,6 +68,6 @@ Beyond code and digital sketching, I spend my time tinkering with mechanical sys
 <br/><br/>
 
 <!-- Forced Yellow Footer Banner WITH Baked-In Text -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=120&section=footer&text=©%202026%20Rayane%20—%20Built%20with%20Code%20&%20Craft&fontSize=13&fontAlignY=70&fontColor=ffffff" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=120&section=footer&fontSize=13&fontAlignY=70&fontColor=ffffff" width="100%" alt="Footer Wave" />
 
 </div>
