@@ -1,66 +1,81 @@
 <div align="center">
 
-<!-- Pure SVG Vector Animated Banner -->
-<svg viewBox="0 0 1200 300" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg">
+<!-- Animated Banner with Embedded PFP -->
+<svg viewBox="0 0 900 320" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16" />
-      <stop offset="50%" stop-color="#111827" />
-      <stop offset="100%" stop-color="#0f172a" />
+    <!-- Background Gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="100%" stop-color="#030712" />
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    <!-- Wave Gradient -->
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" />
       <stop offset="50%" stop-color="#818cf8" />
       <stop offset="100%" stop-color="#f43f5e" />
     </linearGradient>
+
+    <!-- Circular Mask for PFP -->
+    <clipPath id="avatarClip">
+      <circle cx="450" cy="115" r="54" />
+    </clipPath>
   </defs>
 
-  <!-- Background -->
-  <rect width="100%" height="100%" fill="url(#bgGrad)" rx="16" />
+  <!-- Canvas Background -->
+  <rect width="100%" height="100%" fill="url(#bg)" rx="16" />
 
-  <!-- Animated Floating Ambient Blobs -->
-  <circle cx="200" cy="150" r="90" fill="#38bdf8" opacity="0.15">
-    <animate attributeName="cy" values="150;90;150" dur="6s" repeatCount="indefinite" />
-    <animate attributeName="r" values="90;110;90" dur="6s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="1000" cy="150" r="100" fill="#f43f5e" opacity="0.12">
-    <animate attributeName="cy" values="150;210;150" dur="7s" repeatCount="indefinite" />
-    <animate attributeName="r" values="100;80;100" dur="7s" repeatCount="indefinite" />
+  <!-- Ambient Glow Behind Avatar -->
+  <circle cx="450" cy="115" r="70" fill="#818cf8" opacity="0.2">
+    <animate attributeName="r" values="65;85;65" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.15;0.35;0.15" dur="4s" repeatCount="indefinite" />
   </circle>
 
-  <!-- Animated Vector Waves -->
-  <path fill="url(#accentGrad)" fill-opacity="0.35" d="M0,230 Q300,170 600,230 T1200,230 L1200,300 L0,300 Z">
-    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+  <!-- PFP Avatar Image -->
+  <image href="https://github.com/zirharayane.png" x="396" y="61" width="108" height="108" clip-path="url(#avatarClip)" />
+  <circle cx="450" cy="115" r="55" fill="none" stroke="#38bdf8" stroke-width="2.5" />
+
+  <!-- Animated Wave Layer 1 -->
+  <path fill="url(#waveGrad)" fill-opacity="0.3" d="M0,230 Q225,180 450,230 T900,230 L900,320 L0,320 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
       values="
-        M0,230 Q300,170 600,230 T1200,230 L1200,300 L0,300 Z;
-        M0,210 Q300,260 600,200 T1200,220 L1200,300 L0,300 Z;
-        M0,230 Q300,170 600,230 T1200,230 L1200,300 L0,300 Z
-      " />
-  </path>
-  <path fill="url(#accentGrad)" fill-opacity="0.6" d="M0,250 Q300,210 600,250 T1200,250 L1200,300 L0,300 Z">
-    <animate attributeName="d" dur="5s" repeatCount="indefinite"
-      values="
-        M0,250 Q300,210 600,250 T1200,250 L1200,300 L0,300 Z;
-        M0,240 Q300,280 600,230 T1200,260 L1200,300 L0,300 Z;
-        M0,250 Q300,210 600,250 T1200,250 L1200,300 L0,300 Z
+        M0,230 Q225,180 450,230 T900,230 L900,320 L0,320 Z;
+        M0,210 Q225,250 450,200 T900,220 L900,320 L0,320 Z;
+        M0,230 Q225,180 450,230 T900,230 L900,320 L0,320 Z
       " />
   </path>
 
-  <!-- Banner Center Text -->
-  <text x="50%" y="42%" text-anchor="middle" fill="#ffffff" font-size="42" font-weight="800" font-family="system-ui, -apple-system, sans-serif" letter-spacing="2">RAYANE</text>
-  <text x="50%" y="60%" text-anchor="middle" fill="#94a3b8" font-size="16" font-family="monospace" letter-spacing="3">FRONT-END • DESIGN • CODE</text>
+  <!-- Animated Wave Layer 2 -->
+  <path fill="url(#waveGrad)" fill-opacity="0.6" d="M0,250 Q225,215 450,250 T900,250 L900,320 L0,320 Z">
+    <animate attributeName="d" dur="4.5s" repeatCount="indefinite"
+      values="
+        M0,250 Q225,215 450,250 T900,250 L900,320 L0,320 Z;
+        M0,240 Q225,270 450,230 T900,260 L900,320 L0,320 Z;
+        M0,250 Q225,215 450,250 T900,250 L900,320 L0,320 Z
+      " />
+  </path>
+
+  <!-- Name / Title -->
+  <text x="50%" y="205" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700" font-family="system-ui, sans-serif" letter-spacing="1">RAYANE</text>
 </svg>
 
-<!-- GitHub Profile Picture Sync -->
-<p align="center">
-  <img src="https://github.com/zirharayane.png" width="110" height="110" style="border-radius: 50%; border: 3px solid #38bdf8; margin-top: -55px; box-shadow: 0 10px 25px rgba(0,0,0,0.5);" alt="Rayane Profile Picture" />
-</p>
+<br/>
 
-### 🎨 Artist & Front-End Developer
+### 🎨 Visuals & Code
 
-Building fast, sharp web apps and visual interfaces. Focused on clean layouts, smooth UI design, and creative scripts.
+I build fast sites, UI mockups, and random web apps.  
+Got an idea or need something made? Shoot me a message.
 
-**Languages:** English • Français • العربية
+**Languages:** EN • FR • AR
+
+<br/>
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://rayane.top)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://rayane.top)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://rayane.top)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://rayane.top)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://rayane.top)
+[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://rayane.top)
 
 <br/>
 
@@ -69,38 +84,4 @@ Building fast, sharp web apps and visual interfaces. Focused on clean layouts, s
 
 <br/>
 
-</div>
-
----
-
-### 🛠️ Stack & Tools
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/UI%2FUX_Design-8B5CF6?style=for-the-badge&logo=adobexd&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-
-</div>
-
----
-
-### 🚀 What I'm Doing
-
-* Building interactive tools and client web apps.
-* Writing modular Python scripts for lightweight tasks.
-* Designing and shipping projects on **[rayane.top](https://rayane.top)**.
-
----
-
-<div align="center">
-  <sub>Let's connect: <a href="mailto:contact@rayane.top">contact@rayane.top</a></sub>
 </div>
