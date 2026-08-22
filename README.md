@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- Warm Golden/Yellow Animated Top Banner with Built-in Title & Subtitle -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,28&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=36&fontColor=ffffff&desc=DEV%20%E2%80%A2%20ART%20%E2%80%A2%20HARDWARE&descFontSize=16&descAlignY=58&descColor=f8fafc&animation=fadeIn" width="100%" alt="Header" />
+<!-- Pure Warm Gold/Yellow Animated Top Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=21,22,23&height=220&section=header&text=RAYANE&fontSize=42&fontAlignY=36&fontColor=ffffff&desc=DEV%20%E2%80%A2%20ART%20%E2%80%A2%20HARDWARE&descFontSize=16&descAlignY=58&descColor=fef08a&animation=fadeIn" width="100%" alt="Header" />
 
-<!-- Round Avatar (SVG Masked so it is perfectly circular on all browsers) -->
+<!-- Round Avatar with Gold Accent Ring -->
 <p align="center" style="margin-top: -30px;">
   <svg width="114" height="114" viewBox="0 0 114 114">
     <defs>
@@ -11,14 +11,14 @@
         <circle cx="57" cy="57" r="52" fill="#FFFFFF" />
       </clipPath>
     </defs>
-    <circle cx="57" cy="57" r="55" fill="#f59e0b" />
+    <circle cx="57" cy="57" r="55" fill="#eab308" />
     <image href="https://github.com/zirharayane.png" width="114" height="114" clip-path="url(#circleView)" />
   </svg>
 </p>
 
 <!-- Pill Links -->
 <a href="https://rayane.top"><img src="https://img.shields.io/badge/🌐_WEBSITE-rayane.top-38BDF8?style=for-the-badge&logoColor=white" /></a>
-<a href="mailto:contact@rayane.top"><img src="https://img.shields.io/badge/✉️_EMAIL-contact@rayane.top-F59E0B?style=for-the-badge&logoColor=white" /></a>
+<a href="mailto:contact@rayane.top"><img src="https://img.shields.io/badge/✉️_EMAIL-contact@rayane.top-EAB308?style=for-the-badge&logoColor=black" /></a>
 <img src="https://img.shields.io/badge/📍_LOCATION-Morocco-10B981?style=for-the-badge&logoColor=white" />
 
 <br/><br/>
@@ -66,21 +66,6 @@ Beyond code and digital sketching, I spend my time tinkering with mechanical sys
 </div>
 
 ---
-
-<div align="center">
-
-[![Email Me](https://img.shields.io/badge/Send_a_Message-contact@rayane.top-F59E0B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@rayane.top)
-[![Visit Website](https://img.shields.io/badge/View_Portfolio-rayane.top-38BDF8?style=for-the-badge&logo=safari&logoColor=white)](https://rayane.top)
-
-<br/><br/>
-
-<!-- Matching Warm Yellow/Amber Bottom Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,28&height=140&section=footer&animation=fadeIn" width="100%" alt="Footer Banner" />
-
-<br/>
-<sub>© 2026 Rayane — Built with Code & Craft</sub>
-
-</div>
 
 ### 🤝 Let's Work Together
 
