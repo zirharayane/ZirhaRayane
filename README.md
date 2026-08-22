@@ -55,10 +55,23 @@ Beyond code and digital sketching, I spend my time tinkering with mechanical sys
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 
-</div>
-
----
 
 ### 🤝 Let's Work Together
 
 Have an app, a landing page, or custom design work you need built?
+
+</div>
+
+---
+
+<div align="center">
+
+[![Email Me](https://img.shields.io/badge/Send_a_Message-contact@rayane.top-F59E0B?style=for-the-badge&logo=gmail&logoColor=black)](mailto:contact@rayane.top)
+[![Visit Website](https://img.shields.io/badge/View_Portfolio-rayane.top-38BDF8?style=for-the-badge&logo=safari&logoColor=white)](https://rayane.top)
+
+<br/><br/>
+
+<!-- Yellow Footer Banner WITH Baked-In Text -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FBBF24,F59E0B,D97706&height=120&section=footer&text=©%202026%20Rayane%20—%20Built%20with%20Code%20&%20Craft&fontSize=13&fontAlignY=70&fontColor=ffffff" width="100%" alt="Footer Wave" />
+
+</div>
