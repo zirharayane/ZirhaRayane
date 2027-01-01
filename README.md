@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://rayane.top">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=E50914&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer+%26+Systems+Maker;Shipping+RStream%2C+RAnime%2C+RMusic+%26+AQUA;Web+%E2%80%A2+Windows+(Electron)+%E2%80%A2+Android+(Capacitor)+%E2%80%A2+Edge;Obsessed+with+speed%2C+zero+bloat+%26+OLED+craft" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=E50914&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer+%26+Systems+Maker;Shipping+RAnime%2C+RMusic%2C+SeoSonar+98+%26+PortHole+98;Web+%E2%80%A2+Windows+(Electron)+%E2%80%A2+Android+(Capacitor)+%E2%80%A2+Edge;Obsessed+with+speed%2C+zero+bloat+%26+OLED+craft" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -35,15 +35,6 @@ I'm **Rayane Zirha** (`RZ™`) — a Moroccan full-stack software engineer, app 
 <table>
   <tr>
     <td width="50%">
-      <h4><a href="https://stream.rayane.top">RStream</a> · <a href="https://github.com/zirharayane/Movies"><code>repo</code></a></h4>
-      <sub>Cross-platform Movies &amp; TV streaming platform with HLS playback, smart search &amp; OLED cinema UI across Web, Windows &amp; Android.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/React-111215?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Vite-111215?style=flat-square&logo=vite&logoColor=646CFF" />
-      <img src="https://img.shields.io/badge/Electron-111215?style=flat-square&logo=electron&logoColor=9FEAF9" />
-      <img src="https://img.shields.io/badge/Capacitor-111215?style=flat-square&logo=capacitor&logoColor=119EFF" />
-      <img src="https://img.shields.io/badge/Cloudflare_Workers-111215?style=flat-square&logo=cloudflareworkers&logoColor=F38020" />
-    </td>
-    <td width="50%">
       <h4><a href="https://anime.rayane.top">RAnime</a> · <a href="https://github.com/zirharayane/Anime"><code>repo</code></a></h4>
       <sub>Anime streaming platform for Web, Windows &amp; Android featuring AniList/TMDB metadata, Supabase cloud sync, ArtPlayer &amp; AniSkip.</sub><br/><br/>
       <img src="https://img.shields.io/badge/React-111215?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -52,8 +43,6 @@ I'm **Rayane Zirha** (`RZ™`) — a Moroccan full-stack software engineer, app 
       <img src="https://img.shields.io/badge/Android-111215?style=flat-square&logo=android&logoColor=3DDC84" />
       <img src="https://img.shields.io/badge/HLS.js-111215?style=flat-square&logo=html5&logoColor=E34F26" />
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h4><a href="https://music.rayane.top">RMusic</a> · <a href="https://github.com/zirharayane/RMusic"><code>repo</code></a></h4>
       <sub>100% free, open-source, ad-free Android music streaming &amp; offline player with OLED black glass UI, synced lyrics &amp; Spotify import.</sub><br/><br/>
@@ -61,6 +50,8 @@ I'm **Rayane Zirha** (`RZ™`) — a Moroccan full-stack software engineer, app 
       <img src="https://img.shields.io/badge/OLED_UI-111215?style=flat-square&logo=css3&logoColor=f3f0ea" />
       <img src="https://img.shields.io/badge/Cloud_Sync-111215?style=flat-square&logo=icloud&logoColor=38BDF8" />
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h4><a href="https://seosonar.rayane.top">SeoSonar 98</a> · <a href="https://github.com/zirharayane/SeoSonar"><code>repo</code></a></h4>
       <sub>Technical SEO crawler, Core Web Vitals auditor &amp; 5-continent latency probe wrapped in a zero-bloat retro Windows 98 suite.</sub><br/><br/>
@@ -68,21 +59,12 @@ I'm **Rayane Zirha** (`RZ™`) — a Moroccan full-stack software engineer, app 
       <img src="https://img.shields.io/badge/Edge_Probes-111215?style=flat-square&logo=cloudflare&logoColor=F38020" />
       <img src="https://img.shields.io/badge/Win98_UI-111215?style=flat-square&logo=windows95&logoColor=008080" />
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h4><a href="https://porthole.rayane.top">PortHole 98</a> · <a href="https://github.com/zirharayane/PortHole98"><code>repo</code></a></h4>
       <sub>Multi-region TCP port reachability checker, CGNAT detector &amp; local subnet scanner across 5 continents with zero bloat.</sub><br/><br/>
       <img src="https://img.shields.io/badge/Python-111215?style=flat-square&logo=python&logoColor=3776AB" />
       <img src="https://img.shields.io/badge/FastAPI-111215?style=flat-square&logo=fastapi&logoColor=009688" />
       <img src="https://img.shields.io/badge/JavaScript-111215?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-    </td>
-    <td width="50%">
-      <h4>AQUA · <a href="https://rayane.top/#aqua-project"><code>showcase</code></a></h4>
-      <sub>Cross-platform autonomous voice AI assistant with native audio streaming, lip-sync rendering, multi-model fallback &amp; local memory.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Voice_AI-111215?style=flat-square&logo=openai&logoColor=f3f0ea" />
-      <img src="https://img.shields.io/badge/Python-111215?style=flat-square&logo=python&logoColor=3776AB" />
-      <img src="https://img.shields.io/badge/OS_Automation-111215?style=flat-square&logo=linux&logoColor=FCC624" />
     </td>
   </tr>
 </table>
