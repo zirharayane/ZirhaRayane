@@ -64,7 +64,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=zirharayane&theme=dark&hide_border=true&background=0D0D12&stroke=1e1e26&ring=FF5A00&fire=FF5A00&currStreakLabel=FF5A00&sideLabels=8B8B9B&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B9B" alt="GitHub Streak" />
+<img src="./assets/streak-card.svg?v=5" width="100%" alt="GitHub Contribution Stats" />
 
 <br/><br/>
 
