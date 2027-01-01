@@ -64,7 +64,7 @@
 
 <div align="center">
 
-<img src="./assets/streak-card.svg?v=5" width="100%" alt="GitHub Contribution Stats" />
+<img src="./assets/streak-card.svg?v=6" width="100%" alt="GitHub Contribution Stats" />
 
 <br/><br/>
 
