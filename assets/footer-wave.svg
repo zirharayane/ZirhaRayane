@@ -1,32 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 76" width="900" height="76" role="presentation">
   <defs>
-    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e50914" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#e50914" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#e50914" stop-opacity="0"/>
+    <linearGradient id="fl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5A00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF5A00" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FF5A00" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="pClip">
+      <path d="M 33 17 Q 25 14 27 23 L 49 104 Q 52 114 60 107 L 75 88 Q 79 83 85 83 L 105 80 Q 114 78 106 71 Z"/>
+    </clipPath>
     <style>
-      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
-      .dot { animation: pulse 2s ease-in-out infinite; }
-      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-      .beam { animation: moveBeam 4.4s ease-in-out infinite; }
-      @keyframes moveBeam {
-        0% { transform: translateX(-300px); }
-        100% { transform: translateX(920px); }
-      }
+      .m { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+      .b { animation: mv 6s ease-in-out infinite; }
+      @keyframes mv { 0% { transform: translateX(-240px); } 100% { transform: translateX(920px); } }
     </style>
   </defs>
-
-  <line x1="0" y1="18" x2="900" y2="18" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
-  <rect class="beam" x="0" y="17" width="260" height="2" fill="url(#fLine)"/>
-
-  <g transform="translate(450, 48)">
-    <circle class="dot" cx="-136" cy="-4" r="3" fill="#e50914"/>
-    <text x="0" y="0" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="1.6" fill="#8b909c">
-      RZ™  ·  ENGINEERED IN MOROCCO
-    </text>
-    <text x="0" y="20" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#52525b">
-      RAYANE.TOP  //  ZERO BLOAT ARCHITECTURE
-    </text>
+  <line x1="0" y1="16" x2="900" y2="16" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+  <rect class="b" x="0" y="15.5" width="220" height="1" fill="url(#fl)"/>
+  <g transform="translate(362, 34) scale(0.18)">
+    <path d="M 33 17 Q 25 14 27 23 L 49 104 Q 52 114 60 107 L 75 88 Q 79 83 85 83 L 105 80 Q 114 78 106 71 Z" fill="#FFFFFF"/>
+    <path d="M 20 8 L 62 34 L 22 52 Z" fill="#FF5A00" clip-path="url(#pClip)"/>
   </g>
+  <text x="458" y="49" text-anchor="middle" class="m" font-size="11" fill="#8B8B9B">
+    Rayane Zirha · RZ™ · rayane.top
+  </text>
 </svg>

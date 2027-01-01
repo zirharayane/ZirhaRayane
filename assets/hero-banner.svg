@@ -1,242 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="RZ — Full-Stack Engineer &amp; Systems Maker">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="RZ — Rayane Zirha">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070709"/>
-      <stop offset="55%" stop-color="#0d0d11"/>
-      <stop offset="100%" stop-color="#19070b"/>
+      <stop offset="100%" stop-color="#0D0D12"/>
     </linearGradient>
 
-    <linearGradient id="crimsonSlash" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e50914" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#e50914" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="#ff2e3a" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#e50914" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="slashSolid" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ff1e2d"/>
-      <stop offset="100%" stop-color="#9e040c"/>
-    </linearGradient>
-
-    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#d4d0c8"/>
-    </linearGradient>
-
-    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#e50914" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#e50914" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#e50914" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="crimsonGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e50914" stop-opacity="0.32"/>
-      <stop offset="60%" stop-color="#e50914" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#e50914" stop-opacity="0"/>
+    <radialGradient id="orb" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#FF5A00" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#FF5A00" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FF5A00" stop-opacity="0"/>
     </radialGradient>
 
-    <pattern id="diagGrid" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
-      <line x1="0" y1="0" x2="0" y2="28" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
-      <line x1="0" y1="0" x2="28" y2="0" stroke="#ffffff" stroke-opacity="0.018" stroke-width="1"/>
-    </pattern>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF5A00" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
 
-    <clipPath id="cardClip">
-      <rect x="0" y="0" width="900" height="280" rx="18"/>
+    <clipPath id="rz-clip">
+      <path d="M 304 20 Q 294 15 297 26 L 322 110 Q 325 121 334 113 L 351 94 Q 355 89 361 89 L 383 85 Q 393 83 384 75 Z"/>
+    </clipPath>
+
+    <clipPath id="frame">
+      <rect width="900" height="220" rx="20"/>
     </clipPath>
 
     <style>
-      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .disp { font-family: 'Space Grotesk', 'Outfit', 'Inter', system-ui, sans-serif; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 
-      .grid-drift {
-        animation: drift 22s linear infinite;
+      .orb-breathe {
+        animation: breathe 7s ease-in-out infinite;
+        transform-origin: 700px 106px;
       }
-      @keyframes drift {
-        from { transform: translate(0, 0); }
-        to { transform: translate(28px, 28px); }
-      }
-
-      .scan {
-        animation: scanMove 6.5s ease-in-out infinite;
-      }
-      @keyframes scanMove {
-        0% { transform: translateY(-90px); opacity: 0; }
-        15% { opacity: 1; }
-        85% { opacity: 1; }
-        100% { transform: translateY(310px); opacity: 0; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.78; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.08); }
       }
 
-      .slash-in {
-        animation: slashSweep 5.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      .ptr-float {
+        animation: floatPtr 5s ease-in-out infinite;
       }
-      @keyframes slashSweep {
-        0%, 10% { transform: translateX(-220px); opacity: 0; }
-        25% { opacity: 0.9; }
-        55% { transform: translateX(620px); opacity: 0; }
-        100% { transform: translateX(620px); opacity: 0; }
+      @keyframes floatPtr {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(3px, -5px); }
       }
 
-      .pulse-dot {
-        animation: blinkDot 2s ease-in-out infinite;
+      .line-sweep {
+        animation: sweep 6s ease-in-out infinite;
       }
-      @keyframes blinkDot {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.35; transform: scale(0.8); }
-      }
-
-      .orbit-ring {
-        transform-origin: 180px 140px;
-        animation: spinSlow 24s linear infinite;
-      }
-      @keyframes spinSlow {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
+      @keyframes sweep {
+        0% { transform: translateX(-280px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(920px); opacity: 0; }
       }
 
-      .orbit-ring-rev {
-        transform-origin: 180px 140px;
-        animation: spinRev 18s linear infinite;
+      .dot-glow {
+        animation: dotPulse 3s ease-in-out infinite;
       }
-      @keyframes spinRev {
-        from { transform: rotate(360deg); }
-        to { transform: rotate(0deg); }
-      }
-
-      .float-p1 { animation: rise 7s ease-in-out infinite; }
-      .float-p2 { animation: rise 9s ease-in-out infinite 1.4s; }
-      .float-p3 { animation: rise 6.5s ease-in-out infinite 2.8s; }
-      .float-p4 { animation: rise 8.2s ease-in-out infinite 0.7s; }
-      @keyframes rise {
-        0% { transform: translate(0, 18px); opacity: 0; }
-        30% { opacity: 0.85; }
-        80% { opacity: 0.5; }
-        100% { transform: translate(26px, -38px); opacity: 0; }
-      }
-
-      .phrase-1 { animation: cycle1 12s infinite; }
-      .phrase-2 { animation: cycle2 12s infinite; }
-      .phrase-3 { animation: cycle3 12s infinite; }
-      @keyframes cycle1 {
-        0%, 28% { opacity: 1; transform: translateY(0); }
-        33%, 95% { opacity: 0; transform: translateY(-8px); }
-        100% { opacity: 1; transform: translateY(0); }
-      }
-      @keyframes cycle2 {
-        0%, 30% { opacity: 0; transform: translateY(8px); }
-        35%, 61% { opacity: 1; transform: translateY(0); }
-        66%, 100% { opacity: 0; transform: translateY(-8px); }
-      }
-      @keyframes cycle3 {
-        0%, 63% { opacity: 0; transform: translateY(8px); }
-        68%, 94% { opacity: 1; transform: translateY(0); }
-        99%, 100% { opacity: 0; transform: translateY(-8px); }
-      }
-
-      .bar-pulse {
-        animation: barGrow 2.6s ease-in-out infinite;
-      }
-      @keyframes barGrow {
-        0%, 100% { opacity: 0.55; }
-        50% { opacity: 1; }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Base Obsidian Canvas -->
-    <rect width="900" height="280" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <!-- Portfolio Base Canvas -->
+    <rect width="900" height="220" fill="url(#bg)"/>
 
-    <!-- Drifting Diagonal Grid -->
-    <g class="grid-drift">
-      <rect x="-40" y="-40" width="980" height="360" fill="url(#diagGrid)"/>
+    <!-- Subtle Ambient Orange Orb (mirrors rayane.top) -->
+    <circle class="orb-breathe" cx="700" cy="106" r="260" fill="url(#orb)"/>
+
+    <!-- Faint hairline grid texture -->
+    <g stroke="#FFFFFF" stroke-opacity="0.028" stroke-width="1">
+      <line x1="0" y1="73" x2="900" y2="73"/>
+      <line x1="0" y1="146" x2="900" y2="146"/>
+      <line x1="300" y1="0" x2="300" y2="220"/>
+      <line x1="600" y1="0" x2="600" y2="220"/>
     </g>
 
-    <!-- Persona-style Angled Crimson Background Slash -->
-    <polygon points="590,0 900,0 900,280 470,280" fill="#e50914" fill-opacity="0.06"/>
-    <polygon points="685,0 715,0 595,280 565,280" fill="#e50914" fill-opacity="0.14"/>
-    <polygon points="730,0 742,0 622,280 610,280" fill="#e50914" fill-opacity="0.45"/>
-    <polygon points="758,0 762,0 642,280 638,280" fill="#ff3b47" fill-opacity="0.65"/>
-
-    <!-- Radial Crimson Ambient Glow behind Monogram -->
-    <circle cx="180" cy="140" r="165" fill="url(#crimsonGlow)"/>
-
-    <!-- Sweeping Scanline -->
-    <rect class="scan" x="0" y="0" width="900" height="72" fill="url(#scanGrad)"/>
-
-    <!-- Orbiting Reticle Rings around RZ Emblem -->
-    <g class="orbit-ring" fill="none">
-      <circle cx="180" cy="140" r="88" stroke="#e50914" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="14 10 3 10"/>
-      <circle cx="180" cy="52" r="3" fill="#e50914"/>
-    </g>
-    <g class="orbit-ring-rev" fill="none">
-      <circle cx="180" cy="140" r="72" stroke="#f3f0ea" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 12"/>
-    </g>
-
-    <!-- Sharp Angled Emblem Card (Persona-inspired skew) -->
-    <g transform="translate(180,140) skewX(-10)">
-      <rect x="-52" y="-44" width="104" height="88" rx="10" fill="#111216" stroke="#e50914" stroke-width="2"/>
-      <rect x="-46" y="-38" width="92" height="76" rx="7" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
-      <text x="0" y="18" text-anchor="middle" class="disp" font-size="50" font-weight="800" letter-spacing="-3" fill="url(#paperGrad)">RZ</text>
-      <rect x="28" y="-30" width="12" height="4" fill="#e50914"/>
-    </g>
-
-    <!-- Floating Diagonal Embers -->
-    <polygon class="float-p1" points="110,200 116,194 122,200 116,206" fill="#e50914"/>
-    <circle class="float-p2" cx="255" cy="96" r="2.5" fill="#f3f0ea" fill-opacity="0.7"/>
-    <polygon class="float-p3" points="540,210 545,205 550,210 545,215" fill="#ff2e3a"/>
-    <rect class="float-p4" x="815" y="170" width="5" height="5" transform="rotate(45 817 172)" fill="#f3f0ea" fill-opacity="0.5"/>
-
-    <!-- Main Right-Side Kinetic Typography (NO duplicate "RAYANE ZIRHA" banner) -->
-    <g transform="translate(310, 74)">
-      <!-- Status Pill -->
-      <g>
-        <rect x="0" y="0" width="194" height="24" rx="12" fill="#14151a" stroke="#e50914" stroke-opacity="0.5" stroke-width="1"/>
-        <circle class="pulse-dot" cx="14" cy="12" r="4" fill="#e50914"/>
-        <text x="26" y="16" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#f3f0ea">SYSTEM ONLINE · 2027</text>
+    <!-- Official RZ™ Lockup (exact geometry from Portfolio/assets/images/rz-lockup-tm.svg) -->
+    <g transform="translate(52, 40) scale(0.86)">
+      <text x="16" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="112" font-weight="900" letter-spacing="-6" fill="#FFFFFF">RZ</text>
+      <g class="ptr-float">
+        <path d="M 304 20 Q 294 15 297 26 L 322 110 Q 325 121 334 113 L 351 94 Q 355 89 361 89 L 383 85 Q 393 83 384 75 Z" fill="#FFFFFF"/>
+        <path d="M 288 8 L 336 37 L 291 58 Z" fill="#FF5A00" clip-path="url(#rz-clip)"/>
       </g>
+      <text x="394" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="800" letter-spacing="1" fill="#FFFFFF" opacity="0.88">TM</text>
+    </g>
 
-      <!-- Main Punchy Statement -->
-      <text x="0" y="72" class="disp" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#ffffff">
-        BUILD FAST.
-      </text>
-      <text x="0" y="110" class="disp" font-size="38" font-weight="800" letter-spacing="-1.2" fill="url(#slashSolid)">
-        ZERO BLOAT.
-      </text>
+    <!-- Subtle Vertical Divider -->
+    <line x1="472" y1="54" x2="472" y2="166" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
 
-      <!-- Rotating Kinetic Subtitle -->
-      <g transform="translate(0, 140)">
-        <rect x="0" y="-13" width="3" height="18" fill="#e50914"/>
-        <text class="mono phrase-1" x="14" y="1" font-size="13.5" font-weight="600" letter-spacing="0.8" fill="#d4d4d8">
-          FULL-STACK ENGINEER &amp; SYSTEMS MAKER
-        </text>
-        <text class="mono phrase-2" x="14" y="1" font-size="13.5" font-weight="600" letter-spacing="0.8" fill="#d4d4d8">
-          WEB · ELECTRON · ANDROID · EDGE WORKERS
-        </text>
-        <text class="mono phrase-3" x="14" y="1" font-size="13.5" font-weight="600" letter-spacing="0.8" fill="#d4d4d8">
-          MOROCCO  //  EN · FR · AR
+    <!-- Plain, direct developer intro -->
+    <g transform="translate(508, 86)">
+      <text x="0" y="0" class="sans" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#FFFFFF">
+        Rayane Zirha
+      </text>
+      <text x="0" y="28" class="sans" font-size="14" font-weight="400" fill="#8B8B9B">
+        Developer, designer, and maker from Morocco.
+      </text>
+      <g transform="translate(0, 56)">
+        <circle class="dot-glow" cx="4" cy="-4" r="3.5" fill="#FF5A00"/>
+        <text x="16" y="0" class="mono" font-size="11.5" fill="#8B8B9B">
+          rayane.top  ·  EN / FR / AR
         </text>
       </g>
     </g>
 
-    <!-- Sweeping Crimson Highlight Streak -->
-    <polygon class="slash-in" points="0,0 130,0 60,280 -70,280" fill="url(#crimsonSlash)" fill-opacity="0.12"/>
+    <!-- Quiet sweeping bottom accent -->
+    <rect x="0" y="218" width="900" height="2" fill="rgba(255,255,255,0.04)"/>
+    <rect class="line-sweep" x="0" y="218" width="240" height="2" fill="url(#sheen)"/>
 
-    <!-- Top & Bottom Corner HUD Brackets -->
-    <path d="M18,32 L18,18 L36,18" fill="none" stroke="#e50914" stroke-width="2" stroke-opacity="0.75"/>
-    <path d="M882,32 L882,18 L864,18" fill="none" stroke="#f3f0ea" stroke-width="1.5" stroke-opacity="0.4"/>
-    <path d="M18,248 L18,262 L36,262" fill="none" stroke="#f3f0ea" stroke-width="1.5" stroke-opacity="0.4"/>
-    <path d="M882,248 L882,262 L864,262" fill="none" stroke="#e50914" stroke-width="2" stroke-opacity="0.75"/>
-
-    <!-- Top Right HUD Coordinates -->
-    <text x="854" y="29" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.6" fill="#a1a1aa">
-      RAYANE.TOP // RZ™
-    </text>
-
-    <!-- Bottom Crimson Progress Bar Accent -->
-    <rect x="0" y="277" width="900" height="3" fill="#18181b"/>
-    <rect class="bar-pulse" x="0" y="277" width="380" height="3" fill="#e50914"/>
-
-    <!-- Outer Border -->
-    <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+    <!-- Glass Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="19.5" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
   </g>
 </svg>
