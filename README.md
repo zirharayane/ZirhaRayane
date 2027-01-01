@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="RZ™ — Rayane Zirha" />
+<img src="./assets/hero-banner.svg?v=3" width="100%" alt="RZ™ — Rayane Zirha" />
 
 <br/><br/>
 
@@ -14,13 +14,13 @@
 
 </div>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider.svg?v=3" width="100%" alt="" /></p>
 
 <p align="center">
-  <img src="./assets/terminal-whoami.svg" width="100%" alt="About Rayane Zirha" />
+  <img src="./assets/terminal-whoami.svg?v=3" width="100%" alt="About Rayane Zirha" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider.svg?v=3" width="100%" alt="" /></p>
 
 ### Projects
 
@@ -28,21 +28,21 @@
   <tr>
     <td width="33.3%" align="center">
       <a href="https://music.rayane.top">
-        <img src="./assets/card-rmusic.svg" width="100%" alt="RMusic" />
+        <img src="./assets/card-rmusic.svg?v=3" width="100%" alt="RMusic" />
       </a>
       <br/>
       <sub><a href="https://music.rayane.top">Site</a> &nbsp;·&nbsp; <a href="https://github.com/zirharayane/RMusic">Code</a></sub>
     </td>
     <td width="33.3%" align="center">
       <a href="https://seosonar.rayane.top">
-        <img src="./assets/card-seosonar.svg" width="100%" alt="SeoSonar 98" />
+        <img src="./assets/card-seosonar.svg?v=3" width="100%" alt="SeoSonar 98" />
       </a>
       <br/>
       <sub><a href="https://seosonar.rayane.top">Site</a> &nbsp;·&nbsp; <a href="https://github.com/zirharayane/SeoSonar">Code</a></sub>
     </td>
     <td width="33.3%" align="center">
       <a href="https://porthole.rayane.top">
-        <img src="./assets/card-porthole.svg" width="100%" alt="PortHole 98" />
+        <img src="./assets/card-porthole.svg?v=3" width="100%" alt="PortHole 98" />
       </a>
       <br/>
       <sub><a href="https://porthole.rayane.top">Site</a> &nbsp;·&nbsp; <a href="https://github.com/zirharayane/PortHole98">Code</a></sub>
@@ -50,7 +50,7 @@
   </tr>
 </table>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider.svg?v=3" width="100%" alt="" /></p>
 
 ### Stack
 
@@ -86,7 +86,7 @@
 
 </div>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider.svg?v=3" width="100%" alt="" /></p>
 
 ### Activity
 
@@ -101,5 +101,5 @@
 </div>
 
 <p align="center">
-  <img src="./assets/footer-wave.svg" width="100%" alt="Rayane Zirha · RZ™ · rayane.top" />
+  <img src="./assets/footer-wave.svg?v=3" width="100%" alt="Rayane Zirha · RZ™ · rayane.top" />
 </p>
