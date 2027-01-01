@@ -20,11 +20,11 @@
     <rect width="288" height="148" fill="url(#bg)"/>
     <rect class="g" x="0" y="0" width="90" height="148" fill="url(#glint)" transform="skewX(-16)"/>
     <circle cx="24" cy="28" r="3" fill="#FF5A00"/>
-    <text x="34" y="31.5" class="m" font-size="10" fill="#8B8B9B">Python · FastAPI</text>
+    <text x="34" y="31.5" class="m" font-size="10" fill="#8B8B9B">Backend · Python / FastAPI</text>
     <text x="20" y="64" class="s" font-size="21" font-weight="700" fill="#FFFFFF">PortHole 98</text>
-    <text x="20" y="88" class="s" font-size="12" fill="#8B8B9B">Checks TCP port reachability,</text>
-    <text x="20" y="106" class="s" font-size="12" fill="#8B8B9B">CGNAT, and local subnets</text>
-    <text x="20" y="124" class="s" font-size="12" fill="#8B8B9B">across five regions.</text>
+    <text x="20" y="88" class="s" font-size="12" fill="#8B8B9B">Async TCP port scanner,</text>
+    <text x="20" y="106" class="s" font-size="12" fill="#8B8B9B">CGNAT detector, and subnet</text>
+    <text x="20" y="124" class="s" font-size="12" fill="#8B8B9B">diagnostic API (5 regions).</text>
     <rect x="0.75" y="0.75" width="286.5" height="146.5" rx="15.5" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
   </g>
 </svg>
