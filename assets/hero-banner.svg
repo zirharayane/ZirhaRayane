@@ -77,14 +77,14 @@
       <line x1="600" y1="0" x2="600" y2="220"/>
     </g>
 
-    <!-- Official RZ™ Lockup (from Portfolio/assets/images/rz-lockup-tm.svg) -->
-    <g transform="translate(52, 40) scale(0.86)">
-      <text x="16" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="112" font-weight="900" letter-spacing="-6" fill="#FFFFFF">RZ</text>
+    <!-- Official RZ™ Lockup (text-anchor="end" locks RZ tight against the pointer on every font) -->
+    <g transform="translate(64, 42) scale(0.86)">
+      <text x="278" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-5" fill="#FFFFFF">RZ</text>
       <g class="ptr-float">
         <path d="M 304 20 Q 294 15 297 26 L 322 110 Q 325 121 334 113 L 351 94 Q 355 89 361 89 L 383 85 Q 393 83 384 75 Z" fill="#FFFFFF"/>
         <path d="M 288 8 L 336 37 L 291 58 Z" fill="#FF5A00" clip-path="url(#rz-clip)"/>
       </g>
-      <text x="394" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="800" letter-spacing="1" fill="#FFFFFF" opacity="0.88">TM</text>
+      <text x="394" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1" fill="#FFFFFF" opacity="0.88">TM</text>
     </g>
 
     <line x1="472" y1="54" x2="472" y2="166" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
