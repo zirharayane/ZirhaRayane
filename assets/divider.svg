@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 22" width="900" height="22" role="presentation">
+  <defs>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e50914" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff2432" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#e50914" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .laser {
+        animation: laserSweep 3.8s ease-in-out infinite;
+      }
+      @keyframes laserSweep {
+        0% { transform: translateX(-340px); }
+        100% { transform: translateX(960px); }
+      }
+      .diamond {
+        transform-origin: 450px 11px;
+        animation: pulseD 2.4s ease-in-out infinite;
+      }
+      @keyframes pulseD {
+        0%, 100% { transform: scale(1) rotate(45deg); opacity: 0.75; }
+        50% { transform: scale(1.25) rotate(45deg); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <line x1="0" y1="11" x2="900" y2="11" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <rect class="laser" x="0" y="10" width="280" height="2" fill="url(#sweep)"/>
+  <rect class="diamond" x="446" y="7" width="8" height="8" fill="#0b0c0f" stroke="#e50914" stroke-width="1.6"/>
+</svg>
