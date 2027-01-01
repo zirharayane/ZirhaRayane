@@ -117,8 +117,8 @@ I'm **Rayane Zirha** (`RZ™`) — a Moroccan full-stack software engineer, app 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zirharayane&show_icons=true&hide_border=true&bg_color=0b0c0f&title_color=E50914&icon_color=E50914&text_color=d4d4d8&ring_color=E50914&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zirharayane&layout=compact&hide_border=true&bg_color=0b0c0f&title_color=E50914&text_color=d4d4d8" alt="Top Languages" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zirharayane&theme=github_dark" alt="GitHub Stats" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zirharayane&theme=github_dark" alt="Top Languages" />
 
 <br/><br/>
 
