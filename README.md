@@ -73,7 +73,7 @@
 </div>
 
 <p align="center">
-  <img src="./assets/footer-wave.svg?v=3" width="100%" alt="Rayane Zirha · RZ™ · rayane.top" />
+  <img src="./assets/footer-wave.svg?v=7" width="100%" alt="Rayane Zirha · RZ™ · rayane.top" />
 </p>
 
 <!-- -->

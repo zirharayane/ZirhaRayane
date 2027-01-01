@@ -16,11 +16,13 @@
   </defs>
   <line x1="0" y1="16" x2="900" y2="16" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
   <rect class="b" x="0" y="15.5" width="220" height="1" fill="url(#fl)"/>
-  <g transform="translate(362, 34) scale(0.18)">
-    <path d="M 33 17 Q 25 14 27 23 L 49 104 Q 52 114 60 107 L 75 88 Q 79 83 85 83 L 105 80 Q 114 78 106 71 Z" fill="#FFFFFF"/>
-    <path d="M 20 8 L 62 34 L 22 52 Z" fill="#FF5A00" clip-path="url(#pClip)"/>
+  <g transform="translate(324, 34)">
+    <g transform="translate(0, 1) scale(0.16)">
+      <path d="M 33 17 Q 25 14 27 23 L 49 104 Q 52 114 60 107 L 75 88 Q 79 83 85 83 L 105 80 Q 114 78 106 71 Z" fill="#FFFFFF"/>
+      <path d="M 20 8 L 62 34 L 22 52 Z" fill="#FF5A00" clip-path="url(#pClip)"/>
+    </g>
+    <text x="28" y="15" text-anchor="start" class="m" font-size="11" fill="#8B8B9B">
+      Rayane Zirha · RZ™ · rayane.top
+    </text>
   </g>
-  <text x="458" y="49" text-anchor="middle" class="m" font-size="11" fill="#8B8B9B">
-    Rayane Zirha · RZ™ · rayane.top
-  </text>
 </svg>
